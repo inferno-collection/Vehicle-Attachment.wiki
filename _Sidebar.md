@@ -3,3 +3,5 @@
 * [Command List](https://github.com/inferno-collection/Vehicle-Attachment/wiki/Command-List)
 * [Tutorials](https://github.com/inferno-collection/Vehicle-Attachment/wiki/Tutorials)
   * [Configuring the resource](https://github.com/inferno-collection/Vehicle-Attachment/wiki/Configuring-the-resource)
+* [Advanced Tutorials](https://github.com/inferno-collection/Vehicle-Attachment/wiki/Advanced-Tutorials)
+  * [Triggering events from external resource](https://github.com/inferno-collection/Vehicle-Attachment/wiki/Triggering-events-from-external-resource)
