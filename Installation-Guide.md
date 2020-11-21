@@ -8,6 +8,7 @@
 start inferno-vehicle-attachment
 ```
 5. Config the `config.json` file.
+     - [Click here](https://github.com/inferno-collection/Vehicle-Attachment/wiki/Configuring-the-resource) for a tutorial on how to do so.
 6. Restart your server.
 7. Enjoy!
 
